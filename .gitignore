@@ -1,0 +1,28 @@
+# Python venv klasörleri
+venv/
+env/
+ENV/
+.enviorements/
+.enviorement/
+
+# Build ve cache klasörleri
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# IDE ayar dosyaları
+.vscode/
+.idea/
+
+# BP klasörü (örnek: build veya binary output)
+BProtocol/
+
+
+
+# Log dosyaları
+*.log
+
+# OS dosyaları
+.DS_Store
+Thumbs.db
